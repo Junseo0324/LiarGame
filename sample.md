@@ -1,0 +1,239 @@
+1️⃣ 음식 (Food)
+[
+  {"normal":"피자","liar":"파이"},
+  {"normal":"햄버거","liar":"샌드위치"},
+  {"normal":"치킨","liar":"오리구이"},
+  {"normal":"라면","liar":"우동"},
+  {"normal":"김밥","liar":"초밥"},
+  {"normal":"떡볶이","liar":"쫄면"},
+  {"normal":"짜장면","liar":"짬뽕"},
+  {"normal":"삼겹살","liar":"목살"},
+  {"normal":"비빔밥","liar":"덮밥"},
+  {"normal":"카레","liar":"스튜"},
+  {"normal":"초밥","liar":"롤"},
+  {"normal":"파스타","liar":"리조또"},
+  {"normal":"스테이크","liar":"바비큐"},
+  {"normal":"샐러드","liar":"콜슬로"},
+  {"normal":"만두","liar":"딤섬"},
+  {"normal":"순대","liar":"소시지"},
+  {"normal":"토스트","liar":"브루스케타"},
+  {"normal":"빙수","liar":"아이스크림"},
+  {"normal":"케이크","liar":"머핀"},
+  {"normal":"도넛","liar":"베이글"}
+]
+
+2️⃣ 동물
+[
+  {"normal":"강아지","liar":"늑대"},
+  {"normal":"고양이","liar":"삵"},
+  {"normal":"호랑이","liar":"표범"},
+  {"normal":"사자","liar":"치타"},
+  {"normal":"코끼리","liar":"하마"},
+  {"normal":"기린","liar":"낙타"},
+  {"normal":"말","liar":"당나귀"},
+  {"normal":"토끼","liar":"산토끼"},
+  {"normal":"곰","liar":"너구리"},
+  {"normal":"판다","liar":"너구리"},
+  {"normal":"여우","liar":"코요테"},
+  {"normal":"원숭이","liar":"침팬지"},
+  {"normal":"돌고래","liar":"고래"},
+  {"normal":"상어","liar":"가오리"},
+  {"normal":"독수리","liar":"매"},
+  {"normal":"펭귄","liar":"바다오리"},
+  {"normal":"닭","liar":"칠면조"},
+  {"normal":"오리","liar":"거위"},
+  {"normal":"개구리","liar":"두꺼비"},
+  {"normal":"뱀","liar":"장어"}
+]
+
+3️⃣ 직업
+[
+  {"normal":"의사","liar":"간호사"},
+  {"normal":"경찰","liar":"경비"},
+  {"normal":"소방관","liar":"구조대원"},
+  {"normal":"교사","liar":"강사"},
+  {"normal":"요리사","liar":"주방장"},
+  {"normal":"변호사","liar":"법무사"},
+  {"normal":"검사","liar":"판사"},
+  {"normal":"기자","liar":"작가"},
+  {"normal":"PD","liar":"촬영감독"},
+  {"normal":"배우","liar":"모델"},
+  {"normal":"가수","liar":"댄서"},
+  {"normal":"아이돌","liar":"연습생"},
+  {"normal":"개발자","liar":"프로그래머"},
+  {"normal":"디자이너","liar":"일러스트레이터"},
+  {"normal":"건축가","liar":"토목기사"},
+  {"normal":"파일럿","liar":"승무원"},
+  {"normal":"선수","liar":"코치"},
+  {"normal":"감독","liar":"코치"},
+  {"normal":"유튜버","liar":"스트리머"},
+  {"normal":"사장","liar":"매니저"}
+]
+
+4️⃣ 장소
+[
+  {"normal":"학교","liar":"학원"},
+  {"normal":"병원","liar":"약국"},
+  {"normal":"편의점","liar":"마트"},
+  {"normal":"카페","liar":"베이커리"},
+  {"normal":"식당","liar":"뷔페"},
+  {"normal":"영화관","liar":"극장"},
+  {"normal":"놀이공원","liar":"워터파크"},
+  {"normal":"도서관","liar":"서점"},
+  {"normal":"헬스장","liar":"체육관"},
+  {"normal":"수영장","liar":"사우나"},
+  {"normal":"공항","liar":"터미널"},
+  {"normal":"기차역","liar":"버스터미널"},
+  {"normal":"해변","liar":"강가"},
+  {"normal":"산","liar":"언덕"},
+  {"normal":"캠핑장","liar":"펜션"},
+  {"normal":"호텔","liar":"리조트"},
+  {"normal":"회사","liar":"사무실"},
+  {"normal":"회의실","liar":"강의실"},
+  {"normal":"주차장","liar":"차고"},
+  {"normal":"백화점","liar":"아울렛"}
+]
+
+5️⃣ 물건
+[
+  {"normal":"휴대폰","liar":"태블릿"},
+  {"normal":"노트북","liar":"데스크탑"},
+  {"normal":"마우스","liar":"터치패드"},
+  {"normal":"키보드","liar":"키패드"},
+  {"normal":"이어폰","liar":"헤드폰"},
+  {"normal":"카메라","liar":"캠코더"},
+  {"normal":"시계","liar":"스마트워치"},
+  {"normal":"지갑","liar":"파우치"},
+  {"normal":"가방","liar":"백팩"},
+  {"normal":"우산","liar":"양산"},
+  {"normal":"책","liar":"잡지"},
+  {"normal":"연필","liar":"샤프"},
+  {"normal":"볼펜","liar":"만년필"},
+  {"normal":"의자","liar":"소파"},
+  {"normal":"책상","liar":"테이블"},
+  {"normal":"침대","liar":"매트리스"},
+  {"normal":"거울","liar":"유리"},
+  {"normal":"전등","liar":"스탠드"},
+  {"normal":"리모컨","liar":"컨트롤러"},
+  {"normal":"TV","liar":"모니터"}
+]
+
+6️⃣ 스포츠
+[
+  {"normal":"축구","liar":"풋살"},
+  {"normal":"야구","liar":"소프트볼"},
+  {"normal":"농구","liar":"길거리농구"},
+  {"normal":"배구","liar":"족구"},
+  {"normal":"테니스","liar":"배드민턴"},
+  {"normal":"탁구","liar":"피구"},
+  {"normal":"골프","liar":"스크린골프"},
+  {"normal":"수영","liar":"다이빙"},
+  {"normal":"마라톤","liar":"조깅"},
+  {"normal":"복싱","liar":"킥복싱"},
+  {"normal":"태권도","liar":"가라테"},
+  {"normal":"유도","liar":"레슬링"},
+  {"normal":"검도","liar":"펜싱"},
+  {"normal":"스케이트","liar":"롤러스케이트"},
+  {"normal":"스키","liar":"스노보드"},
+  {"normal":"서핑","liar":"웨이크보드"},
+  {"normal":"클라이밍","liar":"암벽등반"},
+  {"normal":"사이클","liar":"자전거"},
+  {"normal":"양궁","liar":"사격"},
+  {"normal":"볼링","liar":"컬링"}
+]
+
+7️⃣ 영화 / 콘텐츠
+[
+  {"normal":"영화","liar":"드라마"},
+  {"normal":"애니메이션","liar":"만화"},
+  {"normal":"공포영화","liar":"스릴러"},
+  {"normal":"로맨스","liar":"멜로"},
+  {"normal":"액션","liar":"범죄"},
+  {"normal":"SF","liar":"판타지"},
+  {"normal":"다큐멘터리","liar":"교양"},
+  {"normal":"예능","liar":"토크쇼"},
+  {"normal":"시트콤","liar":"코미디"},
+  {"normal":"넷플릭스","liar":"유튜브"},
+  {"normal":"극장판","liar":"OVA"},
+  {"normal":"웹드라마","liar":"숏폼"},
+  {"normal":"시리즈","liar":"시즌물"},
+  {"normal":"리메이크","liar":"스핀오프"},
+  {"normal":"속편","liar":"프리퀄"},
+  {"normal":"OST","liar":"BGM"},
+  {"normal":"예고편","liar":"티저"},
+  {"normal":"엔딩","liar":"오프닝"},
+  {"normal":"주연","liar":"조연"},
+  {"normal":"감독","liar":"제작자"}
+]
+
+8️⃣ 학교 / 공부
+[
+  {"normal":"시험","liar":"퀴즈"},
+  {"normal":"중간고사","liar":"기말고사"},
+  {"normal":"과제","liar":"레포트"},
+  {"normal":"발표","liar":"토론"},
+  {"normal":"수업","liar":"강의"},
+  {"normal":"전공","liar":"부전공"},
+  {"normal":"동아리","liar":"학회"},
+  {"normal":"교실","liar":"강의실"},
+  {"normal":"칠판","liar":"화이트보드"},
+  {"normal":"책상","liar":"열람석"},
+  {"normal":"노트","liar":"필기"},
+  {"normal":"공책","liar":"노트북"},
+  {"normal":"문제집","liar":"참고서"},
+  {"normal":"암기","liar":"이해"},
+  {"normal":"복습","liar":"예습"},
+  {"normal":"학점","liar":"성적"},
+  {"normal":"졸업","liar":"수료"},
+  {"normal":"출석","liar":"결석"},
+  {"normal":"교수","liar":"조교"},
+  {"normal":"학생","liar":"청강생"}
+]
+
+9️⃣ 여행
+[
+  {"normal":"여행","liar":"출장"},
+  {"normal":"비행기","liar":"헬기"},
+  {"normal":"기차","liar":"버스"},
+  {"normal":"호텔","liar":"모텔"},
+  {"normal":"숙소","liar":"게스트하우스"},
+  {"normal":"배낭여행","liar":"패키지여행"},
+  {"normal":"지도","liar":"내비게이션"},
+  {"normal":"관광지","liar":"명소"},
+  {"normal":"사진","liar":"영상"},
+  {"normal":"기념품","liar":"선물"},
+  {"normal":"환전","liar":"결제"},
+  {"normal":"여권","liar":"비자"},
+  {"normal":"공항","liar":"항구"},
+  {"normal":"해외","liar":"국내"},
+  {"normal":"투어","liar":"체험"},
+  {"normal":"가이드","liar":"인솔자"},
+  {"normal":"일정","liar":"코스"},
+  {"normal":"숙박","liar":"체류"},
+  {"normal":"휴양","liar":"관광"},
+  {"normal":"모험","liar":"탐험"}
+]
+
+🔟 일상
+[
+  {"normal":"아침","liar":"점심"},
+  {"normal":"저녁","liar":"야식"},
+  {"normal":"출근","liar":"외출"},
+  {"normal":"퇴근","liar":"귀가"},
+  {"normal":"잠","liar":"휴식"},
+  {"normal":"샤워","liar":"세수"},
+  {"normal":"운동","liar":"스트레칭"},
+  {"normal":"청소","liar":"정리"},
+  {"normal":"요리","liar":"배달"},
+  {"normal":"쇼핑","liar":"구경"},
+  {"normal":"약속","liar":"미팅"},
+  {"normal":"연락","liar":"답장"},
+  {"normal":"통화","liar":"메시지"},
+  {"normal":"산책","liar":"외출"},
+  {"normal":"휴대폰","liar":"SNS"},
+  {"normal":"게임","liar":"취미"},
+  {"normal":"음악","liar":"라디오"},
+  {"normal":"영상","liar":"사진"},
+  {"normal":"일기","liar":"메모"},
+  {"normal":"계획","liar":"목표"}
+]
